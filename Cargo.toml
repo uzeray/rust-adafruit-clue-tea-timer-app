@@ -1,0 +1,24 @@
+[package]
+name = "clue-tea-timer"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cortex-m-rt = "0.7.5"
+cortex-m     = "0.7.7"
+panic-halt   = "1.0.0"
+
+nrf52840-hal = "0.16.1"
+nrf52840-pac = "0.12.2"
+
+embedded-hal = "0.2.7"
+
+st7789               = "0.6.1"
+display-interface-spi = "0.4.1"
+embedded-graphics    = "0.7.1"
+heapless             = "0.7.17"
+
+[profile.release]
+codegen-units = 1
+debug = true
+lto = true
